@@ -22,6 +22,10 @@ fi
 
 REAL_USER_HOME="$(eval echo "~$(id -un)")"
 export HOME="$REAL_USER_HOME"
+# The command is commonly launched by an existing Hermes profile. Profile
+# installation must resolve from the user's global ~/.hermes root, not inherit
+# the caller profile's HERMES_HOME.
+unset HERMES_HOME
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 
 if ! command -v git >/dev/null 2>&1; then
@@ -72,7 +76,7 @@ if [ "${#missing[@]}" -gt 0 ]; then
   fail "This GitHub account is not yet authorized for all private Reach repos. Ask the Reach maintainer to add this GitHub username, then rerun the same command."
 fi
 
-BASE_DIR="$REAL_USER_HOME/.reach-digital"
+BASE_DIR="${REACH_SETUP_BASE_DIR:-$REAL_USER_HOME/.reach-digital}"
 PROFILE_CHECKOUT="$BASE_DIR/hermes-profile"
 mkdir -p "$BASE_DIR"
 

@@ -4,7 +4,17 @@ This is the **single public entry point** for a Reach Digital teammate’s Mac.
 
 The launcher contains no client work, credentials, browser cookies, memories, or private profile content. It authenticates the teammate with GitHub, verifies access to the private Reach repositories, and then hands off to the private bootstrap.
 
-## Do this once
+## Give Hermes one link and one command
+
+Link:
+
+`https://github.com/TheProdigal95/reach-digital-hermes-setup`
+
+Paste this as one message into Hermes:
+
+> Set up my complete Reach Digital workspace from https://github.com/TheProdigal95/reach-digital-hermes-setup. Read the README and installer, run the installer, and keep going until the private bootstrap and setup checks finish. Stop only when you need me to complete my own GitHub, API-key, OAuth, ClickUp, or browser login.
+
+Hermes will run this installer:
 
 Open Terminal and paste:
 
@@ -24,12 +34,6 @@ The teammate’s GitHub account must already have access to these private reposi
 - `TheProdigal95/vault`
 - `TheProdigal95/hermes-profile`
 - `TheProdigal95/printing-press`
-
-## Pasteable Hermes instruction
-
-If Hermes Desktop is already installed, give it this:
-
-> Open `https://github.com/TheProdigal95/reach-digital-hermes-setup`, inspect `README.md` and `install.sh`, run the installer, and keep going until its private bootstrap and setup checks finish. Do not invent or copy credentials; stop only for my GitHub/API/OAuth/ClickUp/browser authentication when the scripts explicitly request it.
 
 ## What the launcher installs
 
